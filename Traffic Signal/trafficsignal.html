@@ -1,0 +1,69 @@
+<html>
+    <head>
+        <title>Traffic Signal</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background: linear-gradient(135deg, #dff6ff, #7ec8e3);
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            h1 {
+                margin: 0;
+                color: #0f3d5c;
+                font-size: 2.2rem;
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Traffic Signal</h1>
+        <script>
+            let canvas = document.createElement("canvas");
+            canvas.width = 200;
+            canvas.height = 400;
+            canvas.style.backgroundColor = "#2f3640";
+            canvas.style.border = "10px solid #1e2329";
+            canvas.style.borderRadius = "20px";
+            canvas.style.boxShadow = "0 12px 25px rgba(0, 0, 0, 0.25)";
+            document.body.appendChild(canvas);
+
+            let ctx = canvas.getContext("2d");
+            ctx.fillStyle = "#3b3f46";
+            ctx.fillRect(50, 20, 100, 250);
+            ctx.strokeStyle = "#1e2329";
+            ctx.lineWidth = 5;
+            ctx.strokeRect(50, 20, 100, 250);
+
+            let ctx2 = canvas.getContext("2d");
+            ctx2.beginPath();
+            ctx2.arc(100, 70, 30, 0, 2 * Math.PI);
+            ctx2.fillStyle = "#ff4d4d";
+            ctx2.shadowBlur = 18;
+            ctx2.shadowColor = "#ff4d4d";
+            ctx2.fill();
+
+            let ctx3 = canvas.getContext("2d");
+            ctx3.beginPath();
+            ctx3.arc(100, 145, 30, 0, 2 * Math.PI);
+            ctx3.fillStyle = "#ffd633";
+            ctx3.shadowBlur = 18;
+            ctx3.shadowColor = "#ffd633";
+            ctx3.fill();
+
+            let ctx4 = canvas.getContext("2d");
+            ctx4.beginPath();
+            ctx4.arc(100, 220, 30, 0, 2 * Math.PI);
+            ctx4.fillStyle = "#2ecc71";
+            ctx4.shadowBlur = 18;
+            ctx4.shadowColor = "#2ecc71";
+            ctx4.fill();
+        </script>
+    </body>
+</html>
